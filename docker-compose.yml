@@ -1,0 +1,13 @@
+version: "3.8"
+
+services:
+  type-detector:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - APP_NAME=PostgreSQL Type Detector
+      - MAX_UPLOAD_SIZE_MB=100
+      - DEFAULT_TYPE_MATCH_THRESHOLD=0.90
+    volumes:
+      - ./app:/app/app
